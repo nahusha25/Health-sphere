@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --hs-primary: #123B46;
+  --hs-secondary: #087F8C;
+  --hs-secondary-hover: #066974;
+  --hs-accent: #EAF4F5;
+  --hs-bg: #F5F7F9;
+  --hs-surface: #FFFFFF;
+  --hs-surface-subtle: #F8FAFB;
+  --hs-text: #172B36;
+  --hs-text-muted: #687B85;
+  --hs-border: #E3EAED;
+  --hs-success: #16865B;
+  --hs-warning: #D99121;
+  --hs-error: #D94B4B;
+  --hs-info: #3679C9;
+}
+
+html.dark {
+  --hs-primary: #0D2B33;
+  --hs-secondary: #129AA8;
+  --hs-secondary-hover: #0F838F;
+  --hs-accent: #163C42;
+  --hs-bg: #0B161A;
+  --hs-surface: #112026;
+  --hs-surface-subtle: #152830;
+  --hs-text: #E6F0F2;
+  --hs-text-muted: #8FA5AE;
+  --hs-border: #1E353E;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--hs-bg);
+    color: var(--hs-text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--hs-secondary);
+    outline-offset: 2px;
+  }
+}
